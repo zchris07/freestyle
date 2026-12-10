@@ -410,7 +410,9 @@ Published as a private Claude artifact: https://claude.ai/artifact/CMVgF6WScPG74
   https://freestyle.wtf/, WebApplication JSON-LD (free, MusicApplication, author christopher), a visually hidden `<h1>`
   (`.sr-only`; the page shows only the wordmark), `robots.txt` (allows the site, keeps /beats/, /models/, /tools/ out of
   search, points to the sitemap) and `sitemap.xml` (the one URL; bump `lastmod` on big changes). og:title stays
-  "freestyle.wtf". Google Search Console is set up for the property (see below once verified).
+  "freestyle.wtf". Google Search Console (2026-12-10): URL-prefix property https://freestyle.wtf/ in Chris's Google
+  account, verified automatically by an existing DNS record (keep it), sitemap.xml submitted, recrawl requested. The
+  page was already indexed. After big changes, request indexing again (URL Inspection > Request indexing).
 - Link preview: `og-image.png` (1200x630) is rendered from `tools/og-image.html` with headless Chrome (the command is in
   that file). It shows only the freestyle.wtf wordmark and a rhyme grid, no tagline. `og:title` is "freestyle.wtf".
 - Commits end with: `Co-Authored-By: Claude <noreply@anthropic.com>`.
