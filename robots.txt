@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+# the audio and model files are for the app, not for search results
+Disallow: /beats/
+Disallow: /models/
+Disallow: /tools/
+
+Sitemap: https://freestyle.wtf/sitemap.xml

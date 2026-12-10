@@ -405,6 +405,12 @@ Published as a private Claude artifact: https://claude.ai/artifact/CMVgF6WScPG74
   rendered at 512px by headless Chrome in `tools/make_icons.py`, which writes favicon-32.png, favicon.ico,
   apple-touch-icon.png (180, full-bleed) and prints a 64px PNG data URI for the inline `<link rel="icon">` in index.html
   (inline so it works in the Claude artifact too). Paste the new URI there after changing the design.
+- Search (2026-12-09, Chris wants it found for "freestyle app", "freestyle rap trainer", "freestyle game"...): `<title>`
+  "freestyle.wtf – Freestyle Rap Trainer & Rhyme Game", a keyword description, `<link rel="canonical">` to
+  https://freestyle.wtf/, WebApplication JSON-LD (free, MusicApplication, author christopher), a visually hidden `<h1>`
+  (`.sr-only`; the page shows only the wordmark), `robots.txt` (allows the site, keeps /beats/, /models/, /tools/ out of
+  search, points to the sitemap) and `sitemap.xml` (the one URL; bump `lastmod` on big changes). og:title stays
+  "freestyle.wtf". Google Search Console is set up for the property (see below once verified).
 - Link preview: `og-image.png` (1200x630) is rendered from `tools/og-image.html` with headless Chrome (the command is in
   that file). It shows only the freestyle.wtf wordmark and a rhyme grid, no tagline. `og:title` is "freestyle.wtf".
 - Commits end with: `Co-Authored-By: Claude <noreply@anthropic.com>`.
